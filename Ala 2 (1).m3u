@@ -893,7 +893,7 @@ http://bexui.com:8080/live/972594300077/972594300077/93167.ts
 https://live-hls-web-aja.getaj.net/AJA/02.m3u8
 
 #EXTINF:-1,Alarabia
-http://bexui.com:8080/live/972594300077/972594300077/376.m3u8
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 
 
 #EXTINF:-1,Alaraby TV

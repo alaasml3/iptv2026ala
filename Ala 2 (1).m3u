@@ -359,16 +359,7 @@ https://pbc.furrera.ps/PalLive/VOPTV/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1,Al-Salam 2 new
 http://188.225.225.227:1935/mylive/alsalam/myStream/index.m3u8
-#EXTINF:-1,KolAlNas new
-https://htvint.mada.ps/kolalnas/index.m3u8
-#EXTINF:-1,Raya 1 new
-https://htvmada.mada.ps:4443/raya/index.m3u8
-#EXTINF:-1,Wattan new
-https://htvmada.mada.ps:4443/wattan/index.m3u8
-#EXTINF:-1,Maan new
-https://htvmada.mada.ps:4443/maannews/index.m3u8
-#EXTINF:-1,Orooba tv
-http://htvint.mada.ps:8888/orooba/index.m3u8
+
 
 #EXTINF:-1,Basma Tv
 https://stream.basma.ps/basma/live/playlist.m3u8
@@ -406,7 +397,8 @@ https://live.paltodaytv.com/paltv/live/chunklist.m3u8
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
 
 
-
+#EXTINF:-1,Orooba tv
+http://htvint.mada.ps:8888/orooba/index.m3u8
 
 
 #EXTINF:-1,Audeh
@@ -465,6 +457,14 @@ https://live.jalatech.ps/horya2/index.m3u8?token=test
 
 
 
+#EXTINF:-1,KolAlNas new vpn
+https://htvint.mada.ps/kolalnas/index.m3u8
+#EXTINF:-1,Raya 1 new vpn
+https://htvmada.mada.ps:4443/raya/index.m3u8
+#EXTINF:-1,Wattan new vpn
+https://htvmada.mada.ps:4443/wattan/index.m3u8
+#EXTINF:-1,Maan new vpn
+https://htvmada.mada.ps:4443/maannews/index.m3u8
 
 
 
@@ -958,3 +958,8 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://h
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/canaantv/mono.m3u8
 #EXTINF:-1,Manbar Alquds tv stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/manbaralquds/mono.m3u8
+
+#EXTINF:-1,Shoot sport 1 HD
+http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/194139.ts
+#EXTINF:-1,Shoot sport 2 HD
+http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/195852.ts

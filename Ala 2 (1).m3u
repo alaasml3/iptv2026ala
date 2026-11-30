@@ -431,8 +431,8 @@ https://mtechmeet.online:5443/LiveApp/streams/live_qa7t90.m3u8
 http://htvpalsat.mada.ps:8888/jdeco/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Falestinona tv
 https://ffs3.gulfsat.com/Falestinona-TV/tracks-v1a1/mono.m3u8
-
-
+#EXTINF:-1,Neptone tv
+https://shabab.showtv.ps/live/shabab/fkJtYD2sJQ/19.ts
 
 #EXTINF:-1,Alfajer 1 Jala
 https://live.jalatech.ps/alfajr1hd/index.m3u8?token=test
@@ -544,8 +544,6 @@ https://vstream3.hadara.ps:8443/WattanHD/WattanHD/playlist.m3u8
 #EXTINF:-1,Fajer 2 vpn
 https://vstream2.hadara.ps:8443/AlfajertvHDTwo_web/web/chunks.m3u8
 
-#EXTINF:-1,Sky Sport PS vpn
-https://stream.superskytv.com/hls/master.m3u8
 
 
 
@@ -757,14 +755,7 @@ http://streamer1.furrera.ps/Sama-Astura/index.m3u8
 #EXTINF:-1,Sama-Martial-Arts
 http://streamer1.furrera.ps/Sama-Martil-Arts/index.m3u8
 
-#EXTINF:-1,HBO Blue V
-http://125.227.210.55:1003/VideoInput/play.ts
-#EXTINF:-1,Cinemax V
-http://125.227.210.55:1001/VideoInput/play.ts 
-#EXTINF:-1,HBO EN
-https://tinyurl.com/yn3d3rmd
-#EXTINF:-1,Cinemax EN
-https://tinyurl.com/44efw2rx
+
 
 
 
@@ -902,7 +893,8 @@ https://live.jalatech.ps/al-arabi_jordan/index.m3u8?token=test
 #EXTINF:-1,Skynews arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 #EXTINF:-1,Roya
-https://live.kwikmotion.com/royatvlive/royatv.smil/playlist.m3u8?hdnts=exp=1796048915~acl=/royatvlive/royatv.smil/*~hmac=1769b6e176c201e51a9492e5018c7253faa800330c09097f29a81074f6be8978
+http://213.6.249.126:8560/api/Restream/GetModifiedM3U8?token=bahloool&url=roya
+
 #EXTINF:-1,IRIB UHD/4K
 https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8
 

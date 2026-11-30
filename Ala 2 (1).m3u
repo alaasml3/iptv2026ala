@@ -531,22 +531,16 @@ http://htvint.mada.ps:8889//salamtv/tracks-v1a1/mono.m3u8
 https://htvmada.mada.ps:4443/salamtv/index.m3u8
 
 
+#EXTINF:-1,Orthodox بيت جالا vpn
+http://htvint.mada.ps:8888/orthodox/index.m3u8
 
 
 #EXTINF:-1,KolAlnas vpn
 http://htvmada.mada.ps:8888/kolalnas/tracks-v1a1/mono.m3u8
 #EXTINF:-1,KolAlnas 2 vpn
-
 https://htvmada.mada.ps:4443/kolalnas2/index.m3u8
 #EXTINF:-1,Wattan HD vpn
 https://vstream3.hadara.ps:8443/WattanHD/WattanHD/playlist.m3u8
-
-#EXTINF:-1,Fajer 2 vpn
-https://vstream2.hadara.ps:8443/AlfajertvHDTwo_web/web/chunks.m3u8
-
-
-
-
 
 
 
@@ -586,8 +580,6 @@ http://45.63.116.205/hls/stream1.m3u8
 http://45.63.116.205/hls3/stream1.m3u8
 
 
-#EXTINF:-1,Orthodox بيت جالا
-http://htvint.mada.ps:8888/orthodox/index.m3u8
 
 
 #EXTINF:-1,Alquds View
@@ -895,8 +887,7 @@ https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/ind
 #EXTINF:-1,Roya
 http://213.6.249.126:8560/api/Restream/GetModifiedM3U8?token=bahloool&url=roya
 
-#EXTINF:-1,IRIB UHD/4K
-https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8
+
 
 
 #EXTINF:-1,Alfajer 1 HD
@@ -916,34 +907,27 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://e
 
 #EXTINF:-1,Alfajer 1 HD stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer1-hd2
-
 #EXTINF:-1,Alfajer 1 SD stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer1
 #EXTINF:-1,Alfajer 2 SD stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer2
 #EXTINF:-1,Alfajer 3 SD stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer3
-
 #EXTINF:-1,Alfajer 4 SD stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer4
-
 #EXTINF:-1,Alfajer 5 SD stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer5
-
-
-
-
 
 
 #EXTINF:-1,Raya HD1 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV1_web/web/playlist.m3u8
 #EXTINF:-1,Raya HD2 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV2_web/web/playlist.m3u8
-
 #EXTINF:-1,Raya HD3 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV3_web/web/playlist.m3u8
-#EXTINF:-1,Sky Sport PS  stream
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://stream.superskytv.com/hls/720p/index.m3u8
+
+#EXTINF:-1,Sky Sport ps stream
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://stream.superskytv.com/hls/master.m3u8
 #EXTINF:-1,KolAlnas 2 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://htvmada.mada.ps:8888/kolalnas2/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Canaan tv stream
@@ -951,3 +935,5 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://
 #EXTINF:-1,Manbar Alquds tv stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/manbaralquds/mono.m3u8
 
+#EXTINF:-1,IRIB UHD/4K
+https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8

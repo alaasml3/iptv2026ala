@@ -431,7 +431,8 @@ https://mtechmeet.online:5443/LiveApp/streams/live_qa7t90.m3u8
 http://htvpalsat.mada.ps:8888/jdeco/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Falestinona tv
 https://ffs3.gulfsat.com/Falestinona-TV/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Neptone tv
+
+#EXTINF:-1,Neptune tv
 https://shabab.showtv.ps/live/shabab/fkJtYD2sJQ/19.ts
 
 #EXTINF:-1,Alfajer 1 Jala

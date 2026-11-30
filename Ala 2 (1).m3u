@@ -902,7 +902,7 @@ https://live.jalatech.ps/al-arabi_jordan/index.m3u8?token=test
 #EXTINF:-1,Skynews arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 #EXTINF:-1,Roya
-http://maxplayplatform.com:8080/live/MAXPLAY/1234/904.ts
+https://live.kwikmotion.com/royatvlive/royatv.smil/playlist.m3u8?hdnts=exp=1796048915~acl=/royatvlive/royatv.smil/*~hmac=1769b6e176c201e51a9492e5018c7253faa800330c09097f29a81074f6be8978
 #EXTINF:-1,IRIB UHD/4K
 https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8
 
@@ -959,7 +959,3 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://
 #EXTINF:-1,Manbar Alquds tv stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/manbaralquds/mono.m3u8
 
-#EXTINF:-1,Shoot sport 1 HD
-http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/194139.ts
-#EXTINF:-1,Shoot sport 2 HD
-http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/195852.ts

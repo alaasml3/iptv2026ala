@@ -34,7 +34,8 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/303.ts
 #EXTINF:-1,Horiyaa 3 Sport S 
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18752.ts
 
-
+#EXTINF:-1,Sky Sport ps S
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/23099.ts
 
 #EXTINF:-1,Al-Salam S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18089.ts
@@ -43,6 +44,10 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/308.ts
 
 #EXTINF:-1,KolAlNas S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/307.ts
+
+#EXTINF:-1,KolAlNas 2 S
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/23102.ts
+
 #EXTINF:-1,PNN S 
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/314.ts
  
@@ -58,7 +63,10 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/17651.ts
 #EXTINF:-1,Halaramallah S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/2427.ts
 
-
+#EXTINF:-1,Hebron sat S
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/23103.ts
+#EXTINF:-1,Canaan tv S
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/23104.ts
  
 #EXTINF:-1,Watar sport 2 S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/2434.ts
@@ -886,8 +894,7 @@ https://live.jalatech.ps/al-arabi_jordan/index.m3u8?token=test
 #EXTINF:-1,Skynews arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 #EXTINF:-1,Roya
-http://213.6.249.126:8560/api/Restream/GetModifiedM3U8?token=bahloool&url=roya
-
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/319.ts
 
 
 

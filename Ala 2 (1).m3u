@@ -945,3 +945,8 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://
 
 #EXTINF:-1,IRIB UHD/4K
 https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8
+
+#EXTINF:-1,Shoot sport 1 HD
+http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/194139.ts
+#EXTINF:-1,Shoot sport 2 HD
+http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/195852.ts

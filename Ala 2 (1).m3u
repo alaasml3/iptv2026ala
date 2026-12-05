@@ -2,10 +2,11 @@
 
 
 #EXTM3U
+
+
+
 #EXTINF:-1,Bein 4K
 http://live.showtvcloud.com/ShowTVVVV/m3JtsnJMNc/2026.ts
-
-
 #EXTINF:-1,Bein 1 S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/1443.ts
 #EXTINF:-1,Bein 2 S
@@ -874,12 +875,7 @@ http://bexui.com:8080/live/972594300077/972594300077/7306.ts
 #EXTINF:-1,Dasinya Sport Kurd
 http://bexui.com:8080/live/972594300077/972594300077/93167.ts
 
-#EXTINF:-1,LD Sport 1 Kurd
-https://api.spidernet.ps/api/SubscriberTv/media?kind=live&id=268214&ext=ts
-#EXTINF:-1,AVA Sport Kurd
-https://api.spidernet.ps/api/SubscriberTv/media?kind=live&id=268205&ext=ts
-#EXTINF:-1,NRT Sport Kurd
-https://api.spidernet.ps/api/SubscriberTv/media?kind=live&id=268212&ext=ts
+
 
 #EXTINF:-1,Al Jazeera
 https://live-hls-web-aja.getaj.net/AJA/02.m3u8

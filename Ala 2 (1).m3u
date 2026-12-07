@@ -127,11 +127,8 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18274.ts
 
 
 
-#EXTINF:-1,Sama Falestine 1 S
+#EXTINF:-1,Sama Falestine  S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18311.ts
-#EXTINF:-1,Sama Falestine 2 S
-http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18312.ts
-
 
 #EXTINF:-1,Horiyaa 1  SystemTV
 http://93.184.10.248/alhouriyah/index.m3u8
@@ -229,10 +226,11 @@ http://93.184.10.248/RamallahMunicipality/index.m3u8
 #EXTINF:-1,Mood FM SystemTV
 http://93.184.10.248/moodfm/index.m3u8
 
-#EXTINF:-1,Sama Falestine 1 SystemTV
+#EXTINF:-1,Sama Falestine  SystemTV
 http://93.184.10.248/SamaPales1/index.m3u8
-#EXTINF:-1,Sama Falestine 2 SystemTV
-http://93.184.10.248/SamaPales2/index.m3u8
+
+
+
 #EXTINF:-1,Falestinona tv SystemTV
 http://93.184.10.248/Falestinona-TV/index.m3u8
 
@@ -251,108 +249,121 @@ http://93.184.10.248/swa/index.m3u8
 http://93.184.10.248/asia/index.m3u8
 
 
-
-
-
-#EXTINF:-1,Nablus 1 live 
-http://93.184.10.248/NablusTV1/index.m3u8
-#EXTINF:-1,Nablus 2 live الدوار ثابت  
-http://93.184.10.248/nablus2/index.m3u8
-#EXTINF:-1,Nablus 3 live الاكاديميه متحركة
-http://93.184.10.248/mix6/index.m3u8
-#EXTINF:-1,Nablus 4 live الجزيرة
-http://93.184.10.248/mix5/index.m3u8
-#EXTINF:-1,Nablus 5 live مفرق الكندي
-http://93.184.10.248/mix7/index.m3u8
-#EXTINF:-1,Nablus 6 live نابلس متحرك
-http://93.184.10.248/nablus/index.m3u8
-#EXTINF:-1,Nablus 7 live شارع سفيان
-http://93.184.10.248/nablus5/index.m3u8
-#EXTINF:-1,Nablus 8 live شارع رفيديا
-http://93.184.10.248/mix11/index.m3u8
-#EXTINF:-1,Nablus 9 live New شارع رفيديا
-http://93.184.10.248/rafedia/index.m3u8
-#EXTINF:-1,Nablus 10 live شارع الوطني
-http://93.184.10.248/tejarih1/index.m3u8
-#EXTINF:-1,Nablus 11 live شارع فيصل البلدية الراهبات   
-http://93.184.10.248/tejarih2/index.m3u8
-#EXTINF:-1,Nablus 12 live شارع فيصل البلدية جديد      
-http://93.184.10.248/baladia2/index.m3u8
-#EXTINF:-1,Nablus 13 live طله نابلسية
+#EXTINF:-1,Nablus 1 live نابلس كل
+http://streaming.zaytonatube.com:8080/nb/nb/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Nablus 2 live الدوار من اعلى متحرك
+http://streaming.zaytonatube.com:8080/NablusMix3/NablusMix3/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Nablus 3 live طله نابلسية
 http://93.184.10.248/mix22/index.m3u8
-#EXTINF:-1,Nablus 14 live شارع فيصل الحج نمر
-http://93.184.10.248/nemer-out/index.m3u8
-#EXTINF:-1,Nablus 15 live  جدبد شارع فيصل
-http://93.184.10.248/baladia-mixer/index.m3u8
-#EXTINF:-1,Nablus 16 live شارع فيصل اخر
-http://93.184.10.248/mix33/index.m3u8
-#EXTINF:-1,Nablus 17 live شارع دوار عصيرة
+#EXTINF:-1,Nablus 4 live
+http://93.184.10.248/mix5/index.m3u8
+#EXTINF:-1,Nablus 5 live الدوار قرأن
+http://93.184.10.248/mix8/index.m3u8
+#EXTINF:-1,Nablus 6 live الدوار الشهداء
+http://93.184.10.248/dawar3/index.m3u8
+#EXTINF:-1,Nablus 7 live الدوار ثابت  
+http://93.184.10.248/nablus2/index.m3u8
+#EXTINF:-1,Nablus 8 live 1 متحرك نابلس 
+http://93.184.10.248/nablus/index.m3u8
+#EXTINF:-1,Nablus 9 live 2 متحرك نابلس
+http://93.184.10.248/wael-priv/mpegts
+
+
+#EXTINF:-1,Nablus 10 live مفرق الكندي
+http://93.184.10.248/mix7/index.m3u8
+
+#EXTINF:-1,Nablus 11 live شارع سفيان
+http://93.184.10.248/nablus5/index.m3u8
+#EXTINF:-1,Nablus 12 live شارع رفيديا
+http://93.184.10.248/mix11/index.m3u8
+#EXTINF:-1,Nablus 13 live New شارع رفيديا
+http://93.184.10.248/rafedia/index.m3u8
+#EXTINF:-1,Nablus 14 live شارع الوطني
+http://93.184.10.248/tejarih1/index.m3u8
+#EXTINF:-1,Nablus 15 live شارع دوار عصيرة
 http://93.184.10.248/mix44/index.m3u8
-#EXTINF:-1,Nablus 18 live شارع فيصل متحرك
-http://93.184.10.248/baladia/index.m3u8
+
+#EXTINF:-1,Nablus 16 live شارع فيصل البلدية الراهبات   
+http://93.184.10.248/tejarih2/index.m3u8
+#EXTINF:-1,Nablus 17 live شارع فيصل البلدية جديد      
+http://93.184.10.248/baladia2/index.m3u8
+
+#EXTINF:-1,Nablus 18 live 
+http://93.184.10.248/nemer-out/index.m3u8
 #EXTINF:-1,Nablus 19 live 1 جامع الحج نمر
 http://93.184.10.248/nemer-back/index.m3u8
 #EXTINF:-1,Nablus 20 live 2 جامع الحج نمر
 http://93.184.10.248/nemer-cam/index.m3u8
-#EXTINF:-1,Nablus 21 live  دوار الزيتونة
-http://93.184.10.248/zaytoona/index.m3u8
-#EXTINF:-1,Nablus 22 live 1 المجمع الشرقي
-http://93.184.10.248/sharq/index.m3u8
-#EXTINF:-1,Nablus 23 live  البساتين
-http://93.184.10.248/albasateen/index.m3u8
-#EXTINF:-1,Nablus 24 live  مفرق شارع السلام
-http://93.184.10.248/SalamMafrak/index.m3u8
-#EXTINF:-1,Nablus 25 live 2 المجمع الشرقي
-http://93.184.10.248/sharq2/index.m3u8
-#EXTINF:-1,Nablus 26 live الدوار   
-http://93.184.10.248/dawar2/index.m3u8
-#EXTINF:-1,Nablus 27 live البلدية الجديد   
+
+#EXTINF:-1,Nablus 21 live  جدبد شارع فيصل
+http://93.184.10.248/baladia-mixer/index.m3u8
+#EXTINF:-1,Nablus 22 live البلدية الجديد   
 http://93.184.10.248/baladia2-mixer/index.m3u8
-#EXTINF:-1,Nablus 28 live اخباريه دوار الزيتونة
-http://93.184.10.248/rame/index.m3u8
-#EXTINF:-1,Nablus 29 live الدوار الشهداء
-http://93.184.10.248/dawar3/index.m3u8
-#EXTINF:-1,Nablus 30 live الفاطمية
+#EXTINF:-1,Nablus 23 live شارع فيصل اخر
+http://93.184.10.248/mix33/index.m3u8
+#EXTINF:-1,Nablus 24 live شارع فيصل متحرك
+http://93.184.10.248/baladia/index.m3u8
+
+#EXTINF:-1,Nablus 25 live  دوار الزيتونة
+http://93.184.10.248/zaytoona/index.m3u8
+#EXTINF:-1,Nablus 26 live 1 المجمع الشرقي
+http://93.184.10.248/sharq/index.m3u8
+#EXTINF:-1,Nablus 27 live 2 المجمع الشرقي
+http://93.184.10.248/sharq2/index.m3u8
+
+#EXTINF:-1,Nablus 28 live  البساتين
+http://93.184.10.248/albasateen/index.m3u8
+#EXTINF:-1,Nablus 29 live  مفرق شارع السلام
+http://93.184.10.248/SalamMafrak/index.m3u8
+
+
+
+
+
+
+#EXTINF:-1,Nablus 30 live 1 الفاطمية
 http://93.184.10.248/torbh/index.m3u8
 #EXTINF:-1,Nablus 31 live 2 الفاطمية
 http://93.184.10.248/fatmeh2/index.m3u8
 #EXTINF:-1,Nablus 32 live 3 الفاطمية
 http://93.184.10.248/fatmeh/index.m3u8
+
 #EXTINF:-1,Nablus 33 live 1 شارع مستوصف الرحمة
 http://93.184.10.248/fesl/tracks-v1/mono.m3u8
-#EXTINF:-1,Nablus 34 live الدوار قرأن
-http://93.184.10.248/mix8/index.m3u8
-#EXTINF:-1,Nablus 35 live الاكادمية الجامعه2 
-http://93.184.10.248/akadmia/index.m3u8
-#EXTINF:-1,Nablus 36 live زواتا
-http://93.184.10.248/zawata/index.m3u8
-#EXTINF:-1,Nablus 37 live الاكادمية الجامعه 3
-http://93.184.10.248/akadmia3/index.m3u8
-#EXTINF:-1,Nablus 38 live الاكادمية الجامعه 4
-http://93.184.10.248/akadmia2/index.m3u8
-#EXTINF:-1,Nablus 39 live شارع مستوصف الرحمة 2
+#EXTINF:-1,Nablus 34 live شارع مستوصف الرحمة 2
 http://93.184.10.248/fesl2/index.m3u8
+
+
+#EXTINF:-1,Nablus 35 live زواتا
+http://93.184.10.248/zawata/index.m3u8
+
+#EXTINF:-1,Nablus 36 live 1 الاكاديميه متحركة
+http://93.184.10.248/mix6/index.m3u8
+#EXTINF:-1,Nablus 37 live الاكادمية الجامعه 2 
+http://93.184.10.248/akadmia/index.m3u8
+#EXTINF:-1,Nablus 38 live الاكادمية الجامعه 3
+http://93.184.10.248/akadmia3/index.m3u8
+#EXTINF:-1,Nablus 39 live الاكادمية الجامعه 4
+http://93.184.10.248/akadmia2/index.m3u8
+
+
 #EXTINF:-1,Nablus 40 live سما نابلس 1
 http://93.184.10.248/sama1/index.m3u8
 #EXTINF:-1,Nablus 41 live سما نابلس 2
 http://93.184.10.248/sama/index.m3u8
-#EXTINF:-1,Nablus 42 live   متحركة
-http://93.184.10.248/wael-priv/mpegts
-#EXTINF:-1,Nablus 43 live   المعاجين
+
+#EXTINF:-1,Nablus 42 live   المعاجين
 http://93.184.10.248/mixma3ajen/index.m3u8
 
-#EXTINF:-1,Nablus 44 live مفرق بلاطه
+#EXTINF:-1,Nablus 43 live مفرق بلاطه
 http://93.184.10.248/quds/index.m3u8
-#EXTINF:-1,Nablus 45 live شارع ابن رشد
+#EXTINF:-1,Nablus 44 live شارع ابن رشد
 http://93.184.10.248/IbnRushd/index.m3u8
-#EXTINF:-1,Nablus 46 live الدوار متحرك
-http://htvmada.mada.ps:8888/nabluslive/index.m3u8
-#EXTINF:-1,Nablus 47 live نابلس كل
-http://streaming.zaytonatube.com:8080/nb/nb/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Nablus 48 live الدوار من اعلى متحرك
-http://streaming.zaytonatube.com:8080/NablusMix3/NablusMix3/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Nablus 49 live الدوار جديد
-http://fluu.systemnet.tv/dawar4/index.m3u8
+
+
+
+
+
 
 
 #EXTINF:-1,Ajmal live
@@ -392,12 +403,10 @@ http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8
 #EXTINF:-1,ShababFM z
 https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
  
-#EXTINF:-1,ShababFM mada
-https://htvint.mada.ps/shababfm/tracks-v1a1/mono.m3u8
+
  
 #EXTINF:-1,ShababFM Quran
-https://htvint.mada.ps/shababquran/tracks-v1a1/mono.m3u8
- 
+https://shabab.showtv.ps/live/shabab/fkJtYD2sJQ/1.ts 
 #EXTINF:-1,PaltodayTV
 https://live.paltodaytv.com/paltv/live/chunklist.m3u8
 #EXTINF:-1,Alquds Today
@@ -440,7 +449,8 @@ https://htvmada.mada.ps:4443/moodfm/tracks-v1a1/mono.m3u8
 https://mtechmeet.online:5443/LiveApp/streams/live_qa7t90.m3u8
 
 #EXTINF:-1,Jdeco tv
-http://htvpalsat.mada.ps:8888/jdeco/tracks-v1a1/mono.m3u8
+http://htvpalsat.mada.ps:8888/jdecopn
+/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Falestinona tv
 https://ffs3.gulfsat.com/Falestinona-TV/tracks-v1a1/mono.m3u8
 
@@ -467,8 +477,8 @@ https://live.jalatech.ps/horya1/index.m3u8?token=test
 https://live.jalatech.ps/horya2/index.m3u8?token=test
 
 
-
-
+#EXTINF:-1,Ajmal live vpn
+https://htvmada.mada.ps:4443/Ajmallive/index.m3u8
 
 #EXTINF:-1,KolAlNas new vpn
 https://htvint.mada.ps/kolalnas/index.m3u8
@@ -511,6 +521,8 @@ http://htvmada.mada.ps:8888/raya/tracks-v1a1/playlist.m3u8
 https://vstream3.hadara.ps:8443/Almahed/Almahed/playlist.m3u8
 #EXTINF:-1,ShababFM vpn
 https://vstream3.hadara.ps:8443/shababfm/shababfm/playlist.m3u8
+#EXTINF:-1,ShababFM mada vpn
+https://htvint.mada.ps/shababfm/tracks-v1a1/mono.m3u8
 #EXTINF:-1,PNN vpn
 https://vstream3.hadara.ps:8443/pnn/pnn/playlist.m3u8
 #EXTINF:-1,Horiyaa 1 vpn
@@ -544,8 +556,7 @@ http://htvint.mada.ps:8889//salamtv/tracks-v1a1/mono.m3u8
 https://htvmada.mada.ps:4443/salamtv/index.m3u8
 
 
-#EXTINF:-1,Orthodox بيت جالا vpn
-http://htvint.mada.ps:8888/orthodox/index.m3u8
+
 
 
 #EXTINF:-1,KolAlnas vpn
@@ -593,7 +604,8 @@ http://45.63.116.205/hls/stream1.m3u8
 http://45.63.116.205/hls3/stream1.m3u8
 
 
-
+#EXTINF:-1,Orthodox بيت جالا
+http://htvint.mada.ps:8888/orthodox/index.m3u8
 
 #EXTINF:-1,Alquds View
 https://cdn2.cast-tv.com/23595/Live_Kotel3_ABR/playlist.m3u8
@@ -624,8 +636,7 @@ https://egate.hebron-city.ps:450/api/cameras/stream/90003
 
 #EXTINF:-1,Sama Falestine 1 F
 http://streamer1.furrera.ps/Sama-Palestine/index.m3u8
-#EXTINF:-1,Sama Falestine 2 F
-http://streamer1.furrera.ps/Sama2-Palestine/index.m3u8
+
 #EXTINF:-1,Maan F
 http://streamer2.furrera.ps/MaanTV/index.m3u8
 
@@ -942,10 +953,12 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://
 #EXTINF:-1,Manbar Alquds tv stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/manbaralquds/mono.m3u8
 
-#EXTINF:-1,IRIB UHD/4K
-https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8
+
 
 #EXTINF:-1,Shoot sport 1 HD
 http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/194139.ts
 #EXTINF:-1,Shoot sport 2 HD
 http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/195852.ts
+
+#EXTINF:-1,IRIB UHD/4K
+https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8

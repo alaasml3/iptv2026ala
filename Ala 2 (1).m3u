@@ -3,8 +3,6 @@
 
 #EXTM3U
 
-
-
 #EXTINF:-1,Bein 4K
 http://live.showtvcloud.com/ShowTVVVV/m3JtsnJMNc/2026.ts
 #EXTINF:-1,Bein 1 S
@@ -954,6 +952,19 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://
 http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/194139.ts
 #EXTINF:-1,Shoot sport 2 HD
 http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/195852.ts
+
+#EXTINF:-1,Solo sport HD1
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/19310.ts
+#EXTINF:-1,Solo sport HD2
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/19314.ts
+#EXTINF:-1,Solo sport HD3
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/19318.ts
+#EXTINF:-1,Solo sport HD4
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/19322.ts
+#EXTINF:-1,Solo sport HD5
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/19326.ts
+
+
 
 #EXTINF:-1,IRIB UHD/4K
 https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8

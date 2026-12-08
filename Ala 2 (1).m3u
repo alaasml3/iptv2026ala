@@ -831,7 +831,7 @@ https://live-hls-web-aja.getaj.net/AJA/02.m3u8
 #EXTINF:-1,AlJazeera now
 https://live.jalatech.ps/aljazeeranow/index.m3u8?token=test
 #EXTINF:-1,AlJazeera mubashar
-https://live.jalatech.ps/jazeera_mubashar/index.m3u8?token=test
+https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
 #EXTINF:-1,Alarabia
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 

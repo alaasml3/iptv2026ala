@@ -314,11 +314,6 @@ http://93.184.10.248/albasateen/index.m3u8
 #EXTINF:-1,Nablus 29 live  مفرق شارع السلام
 http://93.184.10.248/SalamMafrak/index.m3u8
 
-
-
-
-
-
 #EXTINF:-1,Nablus 30 live 1 الفاطمية
 http://93.184.10.248/torbh/index.m3u8
 #EXTINF:-1,Nablus 31 live 2 الفاطمية
@@ -357,11 +352,6 @@ http://93.184.10.248/mixma3ajen/index.m3u8
 http://93.184.10.248/quds/index.m3u8
 #EXTINF:-1,Nablus 44 live شارع ابن رشد
 http://93.184.10.248/IbnRushd/index.m3u8
-
-
-
-
-
 
 
 #EXTINF:-1,Ajmal live
@@ -443,8 +433,8 @@ https://htvint.mada.ps/RamallahMunicipality/tracks-v1a1/mono.m3u8
 https://mtechmeet.online:5443/LiveApp/streams/live_qa7t90.m3u8
 
 #EXTINF:-1,Jdeco tv
-http://htvpalsat.mada.ps:8888/jdecopn
-/tracks-v1a1/mono.m3u8
+http://htvpalsat.mada.ps:8888/jdecopn/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1,Falestinona tv
 https://ffs3.gulfsat.com/Falestinona-TV/tracks-v1a1/mono.m3u8
 
@@ -551,17 +541,12 @@ http://htvint.mada.ps:8889//salamtv/tracks-v1a1/mono.m3u8
 https://htvmada.mada.ps:4443/salamtv/index.m3u8
 
 
-
-
-
 #EXTINF:-1,KolAlnas vpn
 http://htvmada.mada.ps:8888/kolalnas/tracks-v1a1/mono.m3u8
 #EXTINF:-1,KolAlnas 2 vpn
 https://htvmada.mada.ps:4443/kolalnas2/index.m3u8
 #EXTINF:-1,Wattan HD vpn
 https://vstream3.hadara.ps:8443/WattanHD/WattanHD/playlist.m3u8
-
-
 
 #EXTINF:-1,WWE
 http://93.184.10.248/wwe/index.m3u8
@@ -579,11 +564,6 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 
 #EXTINF:-1,WWE MBC Power + 
 http://streamer1.furrera.ps/MBC_Power_Plus/index.m3u8
-
-
-
-
-
 
 #EXTINF:-1,Hayat شارع الجامعه الأردنية
 https://video2.getstreamhosting.com:19360/8210/8210.m3u8
@@ -627,7 +607,6 @@ https://egate.hebron-city.ps:450/api/cameras/stream/60007
 #EXTINF:-1,الخليل  Cam 4 View
 https://egate.hebron-city.ps:450/api/cameras/stream/90003
 
-
 #EXTINF:-1,Sama Falestine 1 F
 http://streamer1.furrera.ps/Sama-Palestine/index.m3u8
 
@@ -664,9 +643,6 @@ http://streamer1.furrera.ps/Alhureya/tracks-v1a1/mono.m3u8
 http://streamer1.furrera.ps/AlhureyaSport/index.m3u8
 #EXTINF:-1,Hayat fm F
 http://streamer1.furrera.ps/Hayatfm-Nablus/index.m3u8
-
-
-
 
 #EXTINF:-1,Star Movies AR
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/15956.ts
@@ -707,8 +683,6 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/171.ts
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/269.ts
 
 
-
-
 #EXTINF:-1,Solo Movies AR
 http://live.showtvcloud.com/ShowTVVVV/m3JtsnJMNc/19345.ts
 #EXTINF:-1,Solo Action
@@ -729,13 +703,6 @@ http://live.showtvcloud.com/ShowTVVVV/m3JtsnJMNc/19344.ts
 http://live.showtvcloud.com/ShowTVVVV/m3JtsnJMNc/19343.ts
 #EXTINF:-1,Solo Kids
 http://live.showtvcloud.com/ShowTVVVV/m3JtsnJMNc/19342.ts
-
-
-
-
-
-
-
 
 
 #EXTINF:-1,Furrera Cinema
@@ -765,10 +732,6 @@ http://streamer1.furrera.ps/Sama-Astura/index.m3u8
 #EXTINF:-1,Sama-Martial-Arts
 http://streamer1.furrera.ps/Sama-Martil-Arts/index.m3u8
 
-
-
-
-
 #EXTINF:-1,Star Movies HD
 http://hometv.biz.id/live/0505779903/0505779903/18353.ts
 #EXTINF:-1,Star Movies Select HD
@@ -783,7 +746,6 @@ http://hometv.biz.id/live/0505779903/0505779903/18351.ts
 http://hometv.biz.id/live/0505779903/0505779903/22912.ts
 
 
-
 #EXTINF:-1,Rock Action HD
 http://hometv.biz.id/live/0505779903/0505779903/51.ts
 #EXTINF:-1,Rock Entertainment HD
@@ -792,6 +754,8 @@ http://hometv.biz.id/live/0505779903/0505779903/94.ts
 http://hometv.biz.id/live/0505779903/0505779903/56.ts
 #EXTINF:-1,Galaxy Premium HD
 http://hometv.biz.id/live/0505779903/0505779903/57.ts
+
+
 
 #EXTINF:-1,HBO HD
 http://hometv.biz.id/live/0505779903/0505779903/39.ts
@@ -803,10 +767,6 @@ http://hometv.biz.id/live/0505779903/0505779903/42.ts
 http://hometv.biz.id/live/0505779903/0505779903/41.ts
 #EXTINF:-1,Cinemax HD
 http://hometv.biz.id/live/0505779903/0505779903/43.ts
-
-
-
-
 
 #EXTINF:-1, Felesport 1 F
 http://streamer4.furrera.ps/Felesport1/tracks-v1a1/mono.m3u8
@@ -833,7 +793,6 @@ http://streamer1.furrera.ps/FajerTV6/index.m3u8
 #EXTINF:-1,Alfajer 7 F
 http://streamer1.furrera.ps/FajerTV7/index.m3u8
 
-
 #EXTINF:-1,Alwan sport HD1 
 http://bexui.com:8080/live/972594300077/972594300077/88921.m3u8
 #EXTINF:-1,Alwan sport HD2
@@ -846,13 +805,6 @@ http://bexui.com:8080/live/972594300077/972594300077/88924.m3u8
 http://bexui.com:8080/live/972594300077/972594300077/88925.m3u8
 #EXTINF:-1,Alwan sport HD6
 http://bexui.com:8080/live/972594300077/972594300077/88926.m3u8
-
-
-
-
-
-
-
 
 
 #EXTINF:-1,Alfajer 1 HD SystemTV
@@ -870,26 +822,17 @@ http://fluu.systemnet.tv/Al.Fajer.6.TV/index.m3u8
 #EXTINF:-1,Alfajer 7 HD SystemTV
 http://fluu.systemnet.tv/Al.Fajer.7.TV/index.m3u8
 
-
-
-
-
-
-
 #EXTINF:-1,Duhok Sport Kurd
 http://bexui.com:8080/live/972594300077/972594300077/3087.ts
 
 #EXTINF:-1,Dasinya Sport Kurd
 http://bexui.com:8080/live/972594300077/972594300077/93167.ts
 
-
-
 #EXTINF:-1,Al Jazeera
 https://live-hls-web-aja.getaj.net/AJA/02.m3u8
 
 #EXTINF:-1,Alarabia
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
-
 
 #EXTINF:-1,Alaraby TV
 https://live.jalatech.ps/al-arabi_jordan/index.m3u8?token=test
@@ -898,8 +841,6 @@ https://live.jalatech.ps/al-arabi_jordan/index.m3u8?token=test
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 #EXTINF:-1,Roya
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/319.ts
-
-
 
 #EXTINF:-1,Alfajer 1 HD
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://e2.alfajertv.com/hls/ftv1/index.m3u8

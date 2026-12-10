@@ -31,7 +31,7 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/303.ts
 #EXTINF:-1,Horiyaa 3 Sport S 
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18752.ts
 
-#EXTINF:-1,Sky Sport ps S
+#EXTINF:-1,Sky Sport PS S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/23099.ts
 
 #EXTINF:-1,Al-Salam S
@@ -733,6 +733,9 @@ http://streamer1.furrera.ps/Sama-Astura/index.m3u8
 #EXTINF:-1,Sama-Martial-Arts
 http://streamer1.furrera.ps/Sama-Martil-Arts/index.m3u8
 
+
+
+
 #EXTINF:-1,Star Movies HD
 http://hometv.biz.id/live/0505779903/0505779903/18353.ts
 #EXTINF:-1,Star Movies Select HD
@@ -768,6 +771,32 @@ http://hometv.biz.id/live/0505779903/0505779903/42.ts
 http://hometv.biz.id/live/0505779903/0505779903/41.ts
 #EXTINF:-1,Cinemax HD
 http://hometv.biz.id/live/0505779903/0505779903/43.ts
+
+
+#EXTINF:-1,Star Movies HD ch
+http://23.237.228.134/stream/s_xIv_GPQbL1d_A0ZNlN1vp1U01UPS-xkvnrWH2Kxw_Sk/index.m3u8
+#EXTINF:-1,Star Movies Select HD ch
+http://23.237.228.134/stream/s_xIv_GPQbL1d_A0ZNlN1vp1U01UPS-xkvnrWH2Kxw_Sk/index.m3u8
+#EXTINF:-1,Rock Action HD ch
+http://23.237.228.134/stream/s_B5oGnkL10L7iIFyMPbw1szKosjGJD6V41kW_W-lUadQ/index.m3u8
+#EXTINF:-1,Rock Entertainment HD ch
+http://23.237.228.134/stream/s_1bgDBH92zfYEBprkaQ5CakFxrUNcrKnBpx1FMNbna3A/index.m3u8
+#EXTINF:-1,Rock X stream HD ch
+http://23.237.228.134/stream/s_yqUcPf3Mhg-AqLxc7qyrtgzEzDyw9IoS23Flss7hzhE/index.m3u8
+
+#EXTINF:-1,HBO HD transvision
+http://23.237.228.134/stream/s_Hhhmnit4ftLxulIiKOGURUq-H4MgDbWbsFk1Iw3ym-k/index.m3u8
+#EXTINF:-1,HBO HD ch
+http://23.237.228.134/stream/s_oKD-hJ2h4yOvSyCMa6cOmu1Fxb9P0_5gVtPFdO3Kmcc/index.m3u8
+#EXTINF:-1,HBO Hits HD ch
+http://23.237.228.134/stream/s_iH3gRMeiZrVg1i-q8S2jBaefP4gE1bRaPuxEC5T0PQU/index.m3u8
+#EXTINF:-1,HBO Family HD ch
+http://23.237.228.134/stream/s_JPhB87r0hQHbXU6jx4F9_qjN_MNREEJDc1ufTL7HgBQ/index.m3u8
+#EXTINF:-1,HBO Signature HD ch
+http://23.237.228.134/stream/s_tXt_3oLOUWyMCBHqrZJPiPmL6oSk2A6pgGwwE5P6Vek/index.m3u8
+#EXTINF:-1,Cinemax HD ch
+http://23.237.228.134/stream/s_Dc1jYTlj9JTUg3RNPUW3PZ3G5_D1FDfb_Xsl-1hcmOs/index.m3u8
+
 
 #EXTINF:-1, Felesport 1 F
 http://streamer4.furrera.ps/Felesport1/tracks-v1a1/mono.m3u8
@@ -882,7 +911,7 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://
 #EXTINF:-1,Raya HD3 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV3_web/web/playlist.m3u8
 
-#EXTINF:-1,Sky Sport ps stream
+#EXTINF:-1,Sky Sport PS stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://stream.superskytv.com/hls/master.m3u8
 #EXTINF:-1,KolAlnas 2 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://htvmada.mada.ps:8888/kolalnas2/tracks-v1a1/mono.m3u8

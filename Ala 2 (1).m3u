@@ -854,19 +854,19 @@ https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/ind
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/319.ts
 
 #EXTINF:-1,Alfajer 1 HD
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://e2.alfajertv.com/hls/ftv1/index.m3u8
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alfajertv.com/webstream/hls/ftv1/index.m3u8?token=2c9d953cec0567f5edbef71f0952da28&sid=test
 #EXTINF:-1,Alfajer 2 HD
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://e2.alfajertv.com/hls2/ftv2/index.m3u8
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alfajertv.com/webstream/hls2/ftv2/index.m3u8?token=2c9d953cec0567f5edbef71f0952da28&sid=test
 #EXTINF:-1,Alfajer 3 HD
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://e2.alfajertv.com/hls3/ftv3/index.m3u8
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alfajertv.com/webstream/hls3/ftv3/index.m3u8?token=2c9d953cec0567f5edbef71f0952da28&sid=test
 #EXTINF:-1,Alfajer 4 HD
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://e2.alfajertv.com/hls4/ftv4/index.m3u8
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alfajertv.com/webstream/hls4/ftv4/index.m3u8?token=2c9d953cec0567f5edbef71f0952da28&sid=test
 #EXTINF:-1,Alfajer 5 HD
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://e2.alfajertv.com/hls5/ftv5/index.m3u8
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alfajertv.com/webstream/hls5/ftv5/index.m3u8?token=2c9d953cec0567f5edbef71f0952da28&sid=test
 #EXTINF:-1,Alfajer 6 HD
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://e2.alfajertv.com/hls6/ftv6/index.m3u8
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alfajertv.com/webstream/hls6/ftv6/index.m3u8?token=2c9d953cec0567f5edbef71f0952da28&sid=test
 #EXTINF:-1,Alfajer 7 HD
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://e2.alfajertv.com/hls7/ftv7/index.m3u8
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alfajertv.com/webstream/hls7/ftv7/index.m3u8?token=2c9d953cec0567f5edbef71f0952da28&sid=test
 
 #EXTINF:-1,Alfajer 1 HD stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer1-hd2

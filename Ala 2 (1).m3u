@@ -759,6 +759,14 @@ http://hometv.biz.id/live/0505779903/0505779903/56.ts
 #EXTINF:-1,Galaxy Premium HD
 http://hometv.biz.id/live/0505779903/0505779903/57.ts
 
+#EXTINF:-1,HBO VM
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
+
+#EXTINF:-1,HBO EN
+https://tinyurl.com/yn3d3rmd
+
+#EXTINF:-1,Cinemax EN
+https://tinyurl.com/44efw2rx
 
 
 #EXTINF:-1,HBO HD

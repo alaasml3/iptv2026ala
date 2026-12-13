@@ -901,16 +901,18 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://
 #EXTINF:-1,Raya HD3 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV3_web/web/playlist.m3u8
 
-#EXTINF:-1,Sky Sport PS stream
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://stream.superskytv.com/hls/master.m3u8
+
 #EXTINF:-1,KolAlnas 2 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://htvmada.mada.ps:8888/kolalnas2/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Al-Salam 2 new stream
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/salamtv2/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Canaan tv stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/canaantv/mono.m3u8
 #EXTINF:-1,Manbar Alquds stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/manbaralquds/index.m3u8
-#EXTINF:-1,Al-Salam 2 new
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/salamtv2/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1,Sky Sport PS stream
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://stream.superskytv.com/hls/master.m3u8
 
 #EXTINF:-1,Shoot sport 1 HD
 http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/194139.ts
@@ -928,7 +930,8 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/19322.ts
 #EXTINF:-1,Solo sport HD5
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/19326.ts
 
-
+#EXTINF:-1,Solo sport 4K/HDR
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/19309.ts
 
 #EXTINF:-1,IRIB UHD/4K
 https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8

@@ -123,8 +123,7 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18274.ts
 
 
 
-#EXTINF:-1,Sama Falestine  S
-http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18311.ts
+
 
 #EXTINF:-1,Horiyaa 1  SystemTV
 http://93.184.10.248/alhouriyah/index.m3u8
@@ -222,8 +221,7 @@ http://93.184.10.248/RamallahMunicipality/index.m3u8
 #EXTINF:-1,Mood FM SystemTV
 http://93.184.10.248/moodfm/index.m3u8
 
-#EXTINF:-1,Sama Falestine  SystemTV
-http://93.184.10.248/SamaPales1/index.m3u8
+
 
 
 
@@ -427,8 +425,7 @@ https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playli
 #EXTINF:-1,Wen3aRamallah 
 https://htvint.mada.ps/RamallahMunicipality/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1,Sama Falestine 1
-https://mtechmeet.online:5443/LiveApp/streams/live_qa7t90.m3u8
+
 
 #EXTINF:-1,Jdeco tv
 http://htvpalsat.mada.ps:8888/jdecopn/tracks-v1a1/mono.m3u8
@@ -628,6 +625,8 @@ http://streamer1.furrera.ps/Mawwal-Bethlehem/tracks-v1a1/mono.m3u8
 http://streamer1.furrera.ps/SalamTV/index.m3u8
 #EXTINF:-1,Al-Salam 2 F
 http://streamer1.furrera.ps/Salam2TV/index.m3u8
+#EXTINF:-1,Al-Salam 2 new F
+http://streamer1.furrera.ps/SalamTV2/index.m3u8
 #EXTINF:-1,KolAlnas F
 http://streamer1.furrera.ps/Kol_El_Nas/index.m3u8
 #EXTINF:-1,MarahFM F
@@ -881,7 +880,7 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://live.alfajertv.com/webstream/hls7/ftv7/index.m3u8?token=2c9d953cec0567f5edbef71f0952da28&sid=test
 
 #EXTINF:-1,Alfajer 1 HD stream
-http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer1-hd2
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://tv.alfajertv.com/old/live-westbank-1-HQ.php
 #EXTINF:-1,Alfajer 1 SD stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer1
 #EXTINF:-1,Alfajer 2 SD stream

@@ -537,6 +537,8 @@ http://htvpalsat.mada.ps:8888/salamtv/tracks-v1a1/mono.m3u8
 http://htvint.mada.ps:8889//salamtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Al-Salam new new vpn
 https://htvmada.mada.ps:4443/salamtv/index.m3u8
+#EXTINF:-1,Al-Salam 2 new vpn
+https://htvmada.mada.ps:4443/salamtv2/index.m3u8
 
 
 #EXTINF:-1,KolAlnas vpn
@@ -905,8 +907,8 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=http://h
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/canaantv/mono.m3u8
 #EXTINF:-1,Manbar Alquds tv stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/manbaralquds/mono.m3u8
-
-
+#EXTINF:-1,Al-Salam 2 neww
+http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://htvmada.mada.ps:4443/salamtv2/index.m3u8
 
 #EXTINF:-1,Shoot sport 1 HD
 http://v1.zaytonatube.com:8008/live/livemahtestx/MpaM4Zu7etgT/194139.ts

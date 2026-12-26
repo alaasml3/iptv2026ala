@@ -15,11 +15,11 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/1450.ts
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/1451.ts
 
 
-#EXTINF:-1,Raya 1--- S
+#EXTINF:-1,Raya 1-- S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/293.ts
-#EXTINF:-1,Raya 2--- S
+#EXTINF:-1,Raya sport 1 S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/7950.ts
-#EXTINF:-1,Raya 3--- S
+#EXTINF:-1,Raya sport 2 S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/7951.ts
 
 
@@ -740,27 +740,27 @@ http://streamer1.furrera.ps/Sama-Martil-Arts/index.m3u8
 
 
 #EXTINF:-1,Star Movies HD
-http://hometv.biz.id/live/0505779903/0505779903/18353.ts
+http://home-tv.online:80/live/0505779903/0505779903/18353.ts
 #EXTINF:-1,Star Movies Select HD
-http://hometv.biz.id/live/0505779903/0505779903/18354.ts
+http://home-tv.online:80/live/0505779903/0505779903/18354.ts
 #EXTINF:-1,Movies Now
-http://hometv.biz.id/live/0505779903/0505779903/20979.ts
+http://home-tv.online:80/live/0505779903/0505779903/20979.ts
 #EXTINF:-1,MNX Movies
-http://hometv.biz.id/live/0505779903/0505779903/22773.ts
+http://home-tv.online:80/live/0505779903/0505779903/22773.ts
 #EXTINF:-1,MN+ Movies
-http://hometv.biz.id/live/0505779903/0505779903/18351.ts
+http://home-tv.online:80/live/0505779903/0505779903/18351.ts
 #EXTINF:-1,Studio Universal
-http://hometv.biz.id/live/0505779903/0505779903/22912.ts
+http://home-tv.online:80/live/0505779903/0505779903/22912.ts
 
 
 #EXTINF:-1,Rock Action HD
-http://hometv.biz.id/live/0505779903/0505779903/51.ts
+http://home-tv.online:80/live/0505779903/0505779903/51.ts
 #EXTINF:-1,Rock Entertainment HD
-http://hometv.biz.id/live/0505779903/0505779903/94.ts
+http://home-tv.online:80/live/0505779903/0505779903/94.ts
 #EXTINF:-1,Galaxy HD
-http://hometv.biz.id/live/0505779903/0505779903/56.ts
+http://home-tv.online:80/live/0505779903/0505779903/56.ts
 #EXTINF:-1,Galaxy Premium HD
-http://hometv.biz.id/live/0505779903/0505779903/57.ts
+http://home-tv.online:80/live/0505779903/0505779903/57.ts
 
 #EXTINF:-1,HBO VM
 http://antm.dynu.net:14285/rtp/232.84.1.19:8088
@@ -773,15 +773,15 @@ https://tinyurl.com/44efw2rx
 
 
 #EXTINF:-1,HBO HD
-http://hometv.biz.id/live/0505779903/0505779903/39.ts
+http://home-tv.online:80/live/0505779903/0505779903/39.ts
 #EXTINF:-1,HBO Hits HD
-http://hometv.biz.id/live/0505779903/0505779903/40.ts
+http://home-tv.online:80/live/0505779903/0505779903/40.ts
 #EXTINF:-1,HBO Family HD
-http://hometv.biz.id/live/0505779903/0505779903/42.ts
+http://home-tv.online:80/live/0505779903/0505779903/42.ts
 #EXTINF:-1,HBO Signature HD
-http://hometv.biz.id/live/0505779903/0505779903/41.ts
+http://home-tv.online:80/live/0505779903/0505779903/41.ts
 #EXTINF:-1,Cinemax HD
-http://hometv.biz.id/live/0505779903/0505779903/43.ts
+http://home-tv.online:80/live/0505779903/0505779903/43.ts
 
 
 
@@ -893,11 +893,13 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer4
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer5
 
 
-#EXTINF:-1,Raya HD1 stream
+
+
+#EXTINF:-1,Raya 1 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV1_web/web/playlist.m3u8
-#EXTINF:-1,Raya HD2 stream
+#EXTINF:-1,Raya sport 1 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV2_web/web/playlist.m3u8
-#EXTINF:-1,Raya HD3 stream
+#EXTINF:-1,Raya sport 2 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV3_web/web/playlist.m3u8
 
 

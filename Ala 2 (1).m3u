@@ -686,7 +686,8 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/171.ts
 #EXTINF:-1,MBC Action HD
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/269.ts
 
-
+#EXTINF:-1,Solo new
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/23093.ts
 #EXTINF:-1,Solo Movies AR
 http://live.showtvcloud.com/ShowTVVVV/m3JtsnJMNc/19345.ts
 #EXTINF:-1,Solo Action

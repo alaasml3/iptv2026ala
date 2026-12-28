@@ -436,6 +436,8 @@ https://ffs3.gulfsat.com/Falestinona-TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Neptune tv
 https://shabab.showtv.ps/live/shabab/fkJtYD2sJQ/19.ts
 
+
+
 #EXTINF:-1,Alfajer 1 Jala
 https://live.jalatech.ps/alfajr1hd/index.m3u8?token=test
 #EXTINF:-1,Alfajer 2 Jala
@@ -446,6 +448,12 @@ https://vod1.jalatech.ps/alfajer3/mpegts?token=test
 https://vod1.jalatech.ps/alfajer4/mpegts?token=test
 #EXTINF:-1,Alfajer 5 Jala
 https://vod1.jalatech.ps/alfajer5/mpegts?token=test
+
+#EXTINF:-1,Raya sport 1 Jala
+https://vod1.jalatech.ps/rayasport1/index.m3u8?token=test
+#EXTINF:-1,Raya sport 2 Jala
+https://vod1.jalatech.ps/rayasport2/index.m3u8?token=test
+
 
 #EXTINF:-1,Amen24 Jala
 https://live.jalatech.ps/amen24/index.m3u8?token=test

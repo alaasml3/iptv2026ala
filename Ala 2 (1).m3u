@@ -254,6 +254,9 @@ https://vod1.jalatech.ps/alfajer4/mpegts?token=test
 #EXTINF:-1,Alfajer 5 Jala
 https://vod1.jalatech.ps/alfajer5/mpegts?token=test
 
+#EXTINF:-1,Sky Sport PS Jala
+https://vod1.jalatech.ps/skytv/index.m3u8?token=test
+
 #EXTINF:-1,Raya sport 1 Jala
 https://vod1.jalatech.ps/rayasport1/index.m3u8?token=test
 #EXTINF:-1,Raya sport 2 Jala
@@ -265,11 +268,21 @@ https://live.jalatech.ps/horya1/index.m3u8?token=test
 https://live.jalatech.ps/horya2/index.m3u8?token=test
 #EXTINF:-1,Horiyaa 3 Sport Jala
 https://vod1.jalatech.ps/horyasport/index.m3u8?token=test
+#EXTINF:-1,KolAlNas Jala 
+https://vod1.jalatech.ps/kulalnas1/index.m3u8?token=test
+#EXTINF:-1,KolAlNas 2 Jala 
+https://vod1.jalatech.ps/kulalnas2/index.m3u8?token=test
 
 #EXTINF:-1,Watar Jala
 https://vod1.jalatech.ps/watar/index.m3u8?token=test
 #EXTINF:-1,Watar sport 2 Jala
 https://vod1.jalatech.ps/watarsport1/index.m3u8?token=test
+#EXTINF:-1,Watar sport 3 Jala
+https://vod1.jalatech.ps/watar2/index.m3u8?token=test
+#EXTINF:-1,Watar sport 4 Jala
+https://vod1.jalatech.ps/watar2/index.m3u8?token=test
+#EXTINF:-1,Canaan tv Jala
+https://vod1.jalatech.ps/cannan/index.m3u8?token=test
 
 #EXTINF:-1,Amen24 Jala
 https://live.jalatech.ps/amen24/index.m3u8?token=test
@@ -277,11 +290,23 @@ https://live.jalatech.ps/amen24/index.m3u8?token=test
 https://live.jalatech.ps/maan_Tv/index.m3u8?token=test
 #EXTINF:-1,Mawwal Jala
 https://live.jalatech.ps/mawwal_ps/index.m3u8?token=test
+#EXTINF:-1,AlMahed Jala
+https://vod1.jalatech.ps/nativitytv/index.m3u8?token=test
 
+#EXTINF:-1,MarahFM Jala
+https://vod1.jalatech.ps/marahfm/index.m3u8?token=test
 #EXTINF:-1,Makan Jala
 https://live.jalatech.ps/makan/index.m3u8?token=test
-
-
+#EXTINF:-1,Baldana Jala
+https://vod1.jalatech.ps/baladna/index.m3u8?token=test
+#EXTINF:-1,Radio Albalad Jala
+https://vod1.jalatech.ps/albaladps/index.m3u8?token=test
+#EXTINF:-1,Watan Jala
+https://vod1.jalatech.ps/wattan/index.m3u8?token=test
+#EXTINF:-1,Zaintv Jala
+https://vod1.jalatech.ps/zaintv/index.m3u8?token=test
+#EXTINF:-1,Nawras Tv Jala
+https://vod1.jalatech.ps/nawrastv/index.m3u8?token=test
 
 #EXTINF:-1,Nablus 1 live نابلس كل
 http://streaming.zaytonatube.com:8080/nb/nb/tracks-v1a1/mono.m3u8
@@ -581,7 +606,8 @@ https://htvmada.mada.ps:4443/manbaralquds/index.m3u8
 http://93.184.10.248/wwe/index.m3u8
 #EXTINF:-1,WWE Solo
 http://live.showtvcloud.com/ShowTVVVV/m3JtsnJMNc/19339.ts
-
+#EXTINF:-1,WWE Alwan Jala
+https://live.jalatech.ps/wwe/mpegts?token=test
 #EXTINF:-1,WWE Netflix
 http://bexui.com:8080/live/972594300077/972594300077/6653.ts
 

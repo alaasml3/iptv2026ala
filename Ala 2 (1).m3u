@@ -243,6 +243,46 @@ http://93.184.10.248/swa/index.m3u8
 http://93.184.10.248/asia/index.m3u8
 
 
+#EXTINF:-1,Alfajer 1 Jala
+https://live.jalatech.ps/alfajr1hd/index.m3u8?token=test
+#EXTINF:-1,Alfajer 2 Jala
+https://live.jalatech.ps/alfajr2/index.m3u8?token=test
+#EXTINF:-1,Alfajer 3 Jala
+https://vod1.jalatech.ps/alfajer3/mpegts?token=test
+#EXTINF:-1,Alfajer 4 Jala
+https://vod1.jalatech.ps/alfajer4/mpegts?token=test
+#EXTINF:-1,Alfajer 5 Jala
+https://vod1.jalatech.ps/alfajer5/mpegts?token=test
+
+#EXTINF:-1,Raya sport 1 Jala
+https://vod1.jalatech.ps/rayasport1/index.m3u8?token=test
+#EXTINF:-1,Raya sport 2 Jala
+https://vod1.jalatech.ps/rayasport2/index.m3u8?token=test
+
+#EXTINF:-1,Horiyaa 1 Jala
+https://live.jalatech.ps/horya1/index.m3u8?token=test
+#EXTINF:-1,Horiyaa 2 Jala
+https://live.jalatech.ps/horya2/index.m3u8?token=test
+#EXTINF:-1,Horiyaa 3 Sport Jala
+https://vod1.jalatech.ps/horyasport/index.m3u8?token=test
+
+#EXTINF:-1,Watar Jala
+https://vod1.jalatech.ps/watar/index.m3u8?token=test
+#EXTINF:-1,Watar sport 2 Jala
+https://vod1.jalatech.ps/watarsport1/index.m3u8?token=test
+
+#EXTINF:-1,Amen24 Jala
+https://live.jalatech.ps/amen24/index.m3u8?token=test
+#EXTINF:-1,Maan Jala
+https://live.jalatech.ps/maan_Tv/index.m3u8?token=test
+#EXTINF:-1,Mawwal Jala
+https://live.jalatech.ps/mawwal_ps/index.m3u8?token=test
+
+#EXTINF:-1,Makan Jala
+https://live.jalatech.ps/makan/index.m3u8?token=test
+
+
+
 #EXTINF:-1,Nablus 1 live نابلس كل
 http://streaming.zaytonatube.com:8080/nb/nb/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Nablus 2 live الدوار من اعلى متحرك
@@ -350,6 +390,11 @@ http://93.184.10.248/quds/index.m3u8
 http://93.184.10.248/IbnRushd/index.m3u8
 
 
+
+
+
+
+
 #EXTINF:-1,Ajmal live
 https://shabab.showtv.ps/live/shabab/fkJtYD2sJQ/18.ts
  
@@ -438,36 +483,7 @@ https://shabab.showtv.ps/live/shabab/fkJtYD2sJQ/19.ts
 
 
 
-#EXTINF:-1,Alfajer 1 Jala
-https://live.jalatech.ps/alfajr1hd/index.m3u8?token=test
-#EXTINF:-1,Alfajer 2 Jala
-https://live.jalatech.ps/alfajr2/index.m3u8?token=test
-#EXTINF:-1,Alfajer 3 Jala
-https://vod1.jalatech.ps/alfajer3/mpegts?token=test
-#EXTINF:-1,Alfajer 4 Jala
-https://vod1.jalatech.ps/alfajer4/mpegts?token=test
-#EXTINF:-1,Alfajer 5 Jala
-https://vod1.jalatech.ps/alfajer5/mpegts?token=test
 
-#EXTINF:-1,Raya sport 1 Jala
-https://vod1.jalatech.ps/rayasport1/index.m3u8?token=test
-#EXTINF:-1,Raya sport 2 Jala
-https://vod1.jalatech.ps/rayasport2/index.m3u8?token=test
-
-
-#EXTINF:-1,Amen24 Jala
-https://live.jalatech.ps/amen24/index.m3u8?token=test
-#EXTINF:-1,Maan Jala
-https://live.jalatech.ps/maan_Tv/index.m3u8?token=test
-#EXTINF:-1,Mawwal Jala
-https://live.jalatech.ps/mawwal_ps/index.m3u8?token=test
-
-#EXTINF:-1,Makan Jala
-https://live.jalatech.ps/makan/index.m3u8?token=test
-#EXTINF:-1,Horiyaa 1 Jala
-https://live.jalatech.ps/horya1/index.m3u8?token=test
-#EXTINF:-1,Horiyaa 2 Jala
-https://live.jalatech.ps/horya2/index.m3u8?token=test
 
 
 #EXTINF:-1,Ajmal live vpn

@@ -15,7 +15,7 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/1450.ts
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/1451.ts
 
 
-#EXTINF:-1,Raya 1-- S
+#EXTINF:-1,RayaTV S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/293.ts
 #EXTINF:-1,Raya sport 1 S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/7950.ts
@@ -492,7 +492,7 @@ https://htvmada.mada.ps:4443/Ajmallive/index.m3u8
 https://htvmada.mada.ps:4443/moodfm/tracks-v1a1/mono.m3u8
 #EXTINF:-1,KolAlNas new vpn
 https://htvint.mada.ps/kolalnas/index.m3u8
-#EXTINF:-1,Raya 1 new vpn
+#EXTINF:-1,RayaTV new vpn
 https://htvmada.mada.ps:4443/raya/index.m3u8
 #EXTINF:-1,Wattan new vpn
 https://htvmada.mada.ps:4443/wattan/index.m3u8
@@ -525,7 +525,7 @@ http://htvmada.mada.ps:8888/orient2/index.m3u8
 https://vstream3.hadara.ps:8443/7alafm2020/7alafm2020/chunks.m3u8
 #EXTINF:-1,Watar Sport 4 vpn
 https://vstream3.hadara.ps:8443/watar/watar/playlist.m3u8
-#EXTINF:-1,Raya 1 Mada vpn
+#EXTINF:-1,RayaTV Mada vpn
 http://htvmada.mada.ps:8888/raya/tracks-v1a1/playlist.m3u8
 #EXTINF:-1,AlMahed vpn
 https://vstream3.hadara.ps:8443/Almahed/Almahed/playlist.m3u8
@@ -926,7 +926,7 @@ http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=fajer5
 
 
 
-#EXTINF:-1,Raya 1 stream
+#EXTINF:-1,RayaTV stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV1_web/web/playlist.m3u8
 #EXTINF:-1,Raya sport 1 stream
 http://213.6.249.126:8560/api/stream/GetModifiedM3U8?token=bahloool&url=https://vstream3.hadara.ps:8443/RayaHDTV2_web/web/playlist.m3u8

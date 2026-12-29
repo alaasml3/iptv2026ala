@@ -469,8 +469,7 @@ https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nl
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
 
 
-#EXTINF:-1,Orooba tv
-http://htvint.mada.ps:8888/orooba/index.m3u8
+
 
 
 #EXTINF:-1,Audeh
@@ -507,9 +506,11 @@ https://ffs3.gulfsat.com/Falestinona-TV/tracks-v1a1/mono.m3u8
 https://shabab.showtv.ps/live/shabab/fkJtYD2sJQ/19.ts
 
 
+#EXTINF:-1,Orooba tv
+http://htvint.mada.ps:8888/orooba/index.m3u8
 
-
-
+#EXTINF:-1,AlNajah
+https://streaming.najah.edu:8443/hls/AlNajah.m3u8
 
 #EXTINF:-1,Ajmal live vpn
 https://htvmada.mada.ps:4443/Ajmallive/index.m3u8
@@ -574,7 +575,6 @@ https://htvint.mada.ps/alhouriyah2/index.m3u8
 https://htvint.mada.ps/alhouriyah3/index.m3u8
 #EXTINF:-1,Hayat fm vpn
 https://vstream3.hadara.ps:8443/hayat_web/web/playlist.m3u8
-
 
 #EXTINF:-1,Rehan vpn
 https://vstream3.hadara.ps:8443/rehan_web/web/playlist.m3u8
@@ -990,3 +990,7 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/19309.ts
 
 #EXTINF:-1,IRIB UHD/4K
 https://live-aburayhan1101.telewebion.ir/ek/faratar/live/2160p/index.m3u8
+
+#EXTINF:-1,Mr.Bean
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+

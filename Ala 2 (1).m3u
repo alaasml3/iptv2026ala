@@ -889,6 +889,18 @@ http://bexui.com:8080/live/972594300077/972594300077/88925.m3u8
 #EXTINF:-1,Alwan sport HD6
 http://bexui.com:8080/live/972594300077/972594300077/88926.m3u8
 
+#EXTINF:-1,Alwan sport HD1 Jala
+https://live.jalatech.ps/alwansport1/mpegts?token=test
+#EXTINF:-1,Alwan sport HD2 Jala
+https://vod1.jalatech.ps/alwansport2/mpegts?token=test
+#EXTINF:-1,Alwan sport HD3 Jala
+https://vod1.jalatech.ps/alwansport3/mpegts?token=test
+#EXTINF:-1,Alwan sport HD4 Jala
+https://vod1.jalatech.ps/alwansport4/mpegts?token=test
+#EXTINF:-1,Alwan sport HD5 Jala
+https://vod1.jalatech.ps/alwansport5/mpegts?token=test
+#EXTINF:-1,Alwan sport HD6 Jala
+https://vod1.jalatech.ps/alwansport6/mpegts?token=test
 
 #EXTINF:-1,Alfajer 1 HD SystemTV
 http://fluu.systemnet.tv/Al.Fajer.1.TV/index.m3u8

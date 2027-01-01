@@ -637,39 +637,40 @@ http://45.63.116.205/hls3/stream1.m3u8
 #EXTINF:-1,Orthodox بيت جالا
 http://htvint.mada.ps:8888/orthodox/index.m3u8
 
-#EXTINF:-1,Alquds View
+#EXTINF:-1,Alquds view
 https://cdn2.cast-tv.com/23595/Live_Kotel3_ABR/playlist.m3u8
 
-#EXTINF:-1,Betlahim Cam View
+#EXTINF:-1,Betlahim Cam view
 https://stream.bethlehem-city.org/pano_public/index.m3u8
+#EXTINF:-1,World Cam view
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/23110.ts
 
-#EXTINF:-1,Qalqilyah Cam 1 View
+#EXTINF:-1,Qalqilyah Cam 1 view
 https://cdn.canaantv.ps/live/aabuali.m3u8
-#EXTINF:-1,Qalqilyah Cam 2 View
+#EXTINF:-1,Qalqilyah Cam 2 view
 https://cdn.canaantv.ps/live/amad5l.m3u8
-#EXTINF:-1,Qalqilyah Cam 3 View
+#EXTINF:-1,Qalqilyah Cam 3 view
 https://cdn.canaantv.ps/live/aarabi.m3u8
-
-#EXTINF:-1,Qalqilyah Cam 4 View
+#EXTINF:-1,Qalqilyah Cam 4 view
 https://cdn.canaantv.ps/live/saed.m3u8
-#EXTINF:-1,Qalqilyah Cam 5 View
+#EXTINF:-1,Qalqilyah Cam 5 view
 https://cdn.canaantv.ps/live/sena.m3u8
-#EXTINF:-1,Qalqilyah Cam 6 View
+#EXTINF:-1,Qalqilyah Cam 6 view
 https://cdn.canaantv.ps/live/albrens.m3u8
-#EXTINF:-1,Qalqilyah Cam 7 View
+#EXTINF:-1,Qalqilyah Cam 7 view
 https://cdn.canaantv.ps/live/alaptoptoo.m3u8
-#EXTINF:-1,Qalqilyah Cam 8 View
+#EXTINF:-1,Qalqilyah Cam 8 view
 https://cdn.canaantv.ps/live/alaptop.m3u8
-#EXTINF:-1,Qalqilyah Cam 9 View
+#EXTINF:-1,Qalqilyah Cam 9 view
 https://cdn.canaantv.ps/live/alfateh.m3u8
 
-#EXTINF:-1,الخليل  Cam 1 View
+#EXTINF:-1,الخليل  Cam 1 view
 https://egate.hebron-city.ps:450/api/cameras/stream/60010
-#EXTINF:-1,الخليل  Cam 2 View
+#EXTINF:-1,الخليل  Cam 2 view
 https://egate.hebron-city.ps:450/api/cameras/stream/30009
-#EXTINF:-1,الخليل  Cam 3 View
+#EXTINF:-1,الخليل  Cam 3 view
 https://egate.hebron-city.ps:450/api/cameras/stream/60007
-#EXTINF:-1,الخليل  Cam 4 View
+#EXTINF:-1,الخليل  Cam 4 view
 https://egate.hebron-city.ps:450/api/cameras/stream/90003
 
 #EXTINF:-1,Sama Falestine 1 F
@@ -728,7 +729,7 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/67.ts
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/10351.ts
 #EXTINF:-1,OSN Movies Hollywood HD
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/70.ts
-#EXTINF:-1,OSN Movies Comday HD
+#EXTINF:-1,OSN Movies Comdey HD
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/71.ts
 
 #EXTINF:-1,OSN Movies Family HD
@@ -736,12 +737,16 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/202.ts
 #EXTINF:-1,OSN Movies Crime HD
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/77.ts
 
+
+
 #EXTINF:-1,MBC 1 HD
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/163.ts
 #EXTINF:-1,MBC 2 HD
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/164.ts
 #EXTINF:-1,MBC 3 HD
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/165.ts
+#EXTINF:-1,MBC Masr Comedy HD
+http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/23118.ts
 #EXTINF:-1,MBC Masr HD
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/170.ts
 #EXTINF:-1,MBC Masr 2 HD

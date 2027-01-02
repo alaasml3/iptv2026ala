@@ -93,9 +93,7 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/283.ts
 #EXTINF:-1,AlMadinatv S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/1235.ts
 
- 
-#EXTINF:-1,Mazaya FM S
-http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18693.ts
+
  
 #EXTINF:-1,Al-ZytonaFM S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/17704.ts
@@ -134,8 +132,6 @@ http://93.184.10.248/alhouriyah3/index.m3u8
 
 
 
-#EXTINF:-1,Post Tv SystemTV
-http://93.184.10.248/PostTV/index.m3u8
  
 #EXTINF:-1,Al-Salam SystemTV
 http://93.184.10.248/SalamTV/index.m3u8
@@ -191,8 +187,7 @@ http://93.184.10.248/AwdehTV/index.m3u8
 http://93.184.10.248/almadina/index.m3u8
 
  
-#EXTINF:-1,Mazaya FM SystemTV
-http://93.184.10.248/MazayaFM/index.m3u8
+
  
 #EXTINF:-1,Al-ZytonaFM SystemTV
 http://93.184.10.248/al-zaytoona/index.m3u8
@@ -439,8 +434,6 @@ http://188.225.225.227:1935/mylive/alsalam/myStream/index.m3u8
 https://stream.basma.ps/basma/live/playlist.m3u8
 #EXTINF:-1,Nawras Tv
 http://tv.jawa.ps:1935/jawa/nawrastv/playlist.m3u8
-#EXTINF:-1,Mazaya FM
-http://shabab.showtv.ps/live/shabab/fkJtYD2sJQ/11.m3u8
 
 #EXTINF:-1,Watar
 https://htvint.mada.ps/orient/tracks-v1a1/mono.m3u8
@@ -534,8 +527,7 @@ https://htvmada.mada.ps:4443/canaantv/index.m3u8
 https://vstream3.hadara.ps:8443/gmtc/gmtc/playlist.m3u8
 #EXTINF:-1,Amen24 vpn
 https://vstream3.hadara.ps:8443/amen24/amen24/playlist.m3u8
-#EXTINF:-1,Post Tv vpn
-https://htvmada.mada.ps:4443/posttv/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1,Hekaya vpn
 https://streaming.zaytonatube.com:8081/Hekaya_New_ST/hekayans/index.m3u8
 #EXTINF:-1,Baldana vpn

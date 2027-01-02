@@ -23,7 +23,6 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/7950.ts
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/7951.ts
 
 
-
 #EXTINF:-1,Horiyaa 1  S 
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/302.ts
 #EXTINF:-1,Horiyaa 2  S 
@@ -57,9 +56,6 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18276.ts
 #EXTINF:-1,MarahFM S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/17651.ts
 
-#EXTINF:-1,Halaramallah S
-http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/2427.ts
-
 #EXTINF:-1,Hebron sat S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/23103.ts
 #EXTINF:-1,Canaan tv S
@@ -81,9 +77,6 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/315.ts
 #EXTINF:-1,Hekaya S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/316.ts
 
-
-
-
 #EXTINF:-1,Baladna S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18279.ts
 #EXTINF:-1,Radio Albalad S
@@ -93,35 +86,26 @@ http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/283.ts
 #EXTINF:-1,AlMadinatv S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/1235.ts
 
-
- 
 #EXTINF:-1,Al-ZytonaFM S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/17704.ts
- 
+
 #EXTINF:-1,Ajyal S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/301.ts
 
-
 #EXTINF:-1,Rajeen S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/318.ts
- 
+
 #EXTINF:-1,Watan S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/309.ts
- 
+
 #EXTINF:-1,Nawras Tv S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/3518.ts
- 
+
 #EXTINF:-1,ShababFM S
-
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/299.ts
-
 
 #EXTINF:-1,Wen3aRamallah S
 http://live.showtvcloud.com/ReflectTV/pcDSsrsJqA/18274.ts
-
-
-
-
 
 #EXTINF:-1,Horiyaa 1  SystemTV
 http://93.184.10.248/alhouriyah/index.m3u8
@@ -129,10 +113,6 @@ http://93.184.10.248/alhouriyah/index.m3u8
 http://93.184.10.248/alhouriyah2/index.m3u8
 #EXTINF:-1,Horiyaa 3 Sport SystemTV
 http://93.184.10.248/alhouriyah3/index.m3u8
-
-
-
- 
 #EXTINF:-1,Al-Salam SystemTV
 http://93.184.10.248/SalamTV/index.m3u8
 
@@ -140,23 +120,21 @@ http://93.184.10.248/SalamTV/index.m3u8
 http://93.184.10.248/alsalam2/index.m3u8
 #EXTINF:-1,KolAlNas SystemTV
 http://93.184.10.248/KolAlNas/index.m3u8
- 
+
 #EXTINF:-1,Zaintv SystemTV
 http://93.184.10.248/Zaintv/index.m3u8
- 
+
 #EXTINF:-1,PNN SystemTV
 http://93.184.10.248/PNN/index.m3u8
- 
+
 #EXTINF:-1,Mawwal SystemTV
 http://93.184.10.248/Mawwal/index.m3u8
- 
+
 #EXTINF:-1,AlMahed SystemTV
 http://93.184.10.248/AlMahed/index.m3u8
 #EXTINF:-1,MarahFM SystemTV
 http://93.184.10.248/MarahFM/index.m3u8
- 
-#EXTINF:-1,Halaramallah SystemTV
-http://93.184.10.248/HRamallah-Tv/index.m3u8
+
 #EXTINF:-1,Hayat fm SystemTV
 http://93.184.10.248/Radio-Hayat/index.m3u8
  
@@ -186,28 +164,25 @@ http://93.184.10.248/AwdehTV/index.m3u8
 #EXTINF:-1,AlMadinatv SystemTV
 http://93.184.10.248/almadina/index.m3u8
 
- 
-
- 
 #EXTINF:-1,Al-ZytonaFM SystemTV
 http://93.184.10.248/al-zaytoona/index.m3u8
- 
+
 #EXTINF:-1,Ajyal SystemTV
 http://93.184.10.248/Ajyal.tv.mada/index.m3u8
 #EXTINF:-1,Rehan SystemTV
 http://93.184.10.248/Rehan/index.m3u8
 #EXTINF:-1,Rajeen SystemTV
 http://93.184.10.248/Rajeen/index.m3u8
- 
+
 #EXTINF:-1,Watan SystemTV
 http://93.184.10.248/alWatan/index.m3u8
- 
+
 #EXTINF:-1,Nawras Tv SystemTV
 http://93.184.10.248/NawrasTv/index.m3u8
- 
+
 #EXTINF:-1,ShababFM SystemTV
 http://93.184.10.248/Shabab/index.m3u8
- 
+
 #EXTINF:-1,ShababFM Quran SystemTV
 http://93.184.10.248/Shabab.Quran/index.m3u8
 
@@ -216,13 +191,8 @@ http://93.184.10.248/RamallahMunicipality/index.m3u8
 #EXTINF:-1,Mood FM SystemTV
 http://93.184.10.248/moodfm/index.m3u8
 
-
-
-
-
 #EXTINF:-1,Falestinona tv SystemTV
 http://93.184.10.248/Falestinona-TV/index.m3u8
-
 
 #EXTINF:-1,Orooba tv SystemTV
 http://93.184.10.248/orooba/index.m3u8
@@ -236,7 +206,6 @@ http://93.184.10.248/systemnet/index.m3u8
 http://93.184.10.248/swa/index.m3u8
 #EXTINF:-1,Asia tv SystemTV
 http://93.184.10.248/asia/index.m3u8
-
 
 #EXTINF:-1,Alfajer 1 Jala
 https://live.jalatech.ps/alfajr1hd/index.m3u8?token=test
@@ -437,8 +406,6 @@ http://tv.jawa.ps:1935/jawa/nawrastv/playlist.m3u8
 
 #EXTINF:-1,Watar
 https://htvint.mada.ps/orient/tracks-v1a1/mono.m3u8
-#EXTINF:-1,HalaRamalh
-https://halaramallahtv.com:2053/HRamallah-Tv/HalaRamallah/playlist.m3u8
 
 #EXTINF:-1,AlMadinatv
 https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
